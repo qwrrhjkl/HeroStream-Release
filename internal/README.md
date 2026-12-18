@@ -1,0 +1,1 @@
+内部应用测试包，含可读 JavaScript，仅供内部验证。进入 internal 目录运行 sha256sum -c SHA256SUMS。新机使用 Ubuntu 24.04 x86_64，内核 7.0.0-44-generic，RTX 5060 和 DeckLink Duo 2。将配套 debs 放在 U 盘根目录，在仓库根目录运行 python3 offline/install_deps.py /mnt/usb/debs 进行预检。应用包未集成媒体运行时、浏览器、服务注册和首次初始化。请勿用于生产首装。
